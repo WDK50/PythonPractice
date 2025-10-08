@@ -1,0 +1,12 @@
+ndim:	returns number of dimension of the array
+size:	returns number of elements in the array
+dtype:	returns data type of elements in the array
+shape:	returns the size of the array in each dimension.
+itemsize:	returns the size (in bytes) of each elements in the array
+data:	returns the buffer containing actual elements of the array in memory
+
+
+save():	saves an array to a binary file in the NumPy .npy format.
+load():	loads data from a binary file in the NumPy .npy format
+savetxt():	saves an array to a text file in a specific format
+loadtxt():	loads data from a text file.
